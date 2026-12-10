@@ -11,9 +11,9 @@ MediaKit bundles three focused, dependency-free modules for working with photos 
 
 ## Features
 
-- **Camera** — a complete SwiftUI camera (`CameraView`), an `@Observable` capture engine (`CameraModel`), native document scanning (`DocumentScanner`), live text/barcode scanning (`DataScannerView`), and a photo picker (`PhotoLibraryPicker`).
+- **Camera** — a SwiftUI camera (`CameraView`), an `@Observable` capture engine (`CameraModel`), native document scanning (`DocumentScanner`), live text/barcode scanning (`DataScannerView`), and a photo picker (`PhotoLibraryPicker`).
 - **Cropping** — an end-to-end crop/rotate/flip editor with brightness/contrast/saturation adjustment, color filters, and undo/redo (`CropEditor`).
-- **Imaging** — pixel-level utilities: `UIImage` ↔ `CVPixelBuffer`, storage-optimised encoding (`optimizedForStorage`, `limitedJPEGData`), and cropping.
+- **Imaging** — pixel-level utilities: `UIImage` ↔ `CVPixelBuffer`, storage-optimized encoding (`optimizedForStorage`, `limitedJPEGData`), and cropping.
 
 No third-party dependencies — only AVFoundation, VisionKit, CoreImage, UIKit, and SwiftUI.
 
@@ -66,7 +66,7 @@ let data = image.optimizedForStorage(maxDimension: 2048, jpegQuality: 0.8)
 
 | Product | Description |
 | --- | --- |
-| `AnvyxImageKit` | `UIImage`/`CVPixelBuffer` conversion, resizing, storage-optimised encoding, cropping. |
+| `AnvyxImageKit` | `UIImage`/`CVPixelBuffer` conversion, resizing, storage-optimized encoding, cropping. |
 | `AnvyxCameraKit` | SwiftUI camera, document scanner, live data scanner, photo-library picker. |
 | `AnvyxCropKit` | Crop / rotate / flip editor with adjustments, color filters, and undo/redo. |
 
